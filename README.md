@@ -4,8 +4,7 @@ Open, **wired** smart home built for **Home Assistant** or **OpenHAB**, Raspberr
  
 > 🌐 [opentux.eu](https://opentux.eu) &nbsp;·&nbsp; 📦 [Raspberry Pi 5 images](https://opentux.eu/downloads) &nbsp;·&nbsp; 💬 [info@opentux.eu](mailto:info@opentux.eu)
  
-<img width="600" alt="PiHome dashboard in Home Assistant" src="https://github.com/opentux-project/opentux-project/blob/main/PiHomePro_Wiring_Scheme_v4.0.jpg)" />
- 
+<a href="PiHomePro_Wiring_Scheme_v4.0.jpg"><img width="600" alt="PiHome Pro wiring scheme" src="PiHomePro_Wiring_Scheme_v4.0.jpg" /></a> 
 ## 🏠 Main project
  
 - [**PiHome**](https://github.com/opentux-project/pihome) – ready-to-use wired home automation for Home Assistant or openHAB
